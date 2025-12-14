@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<link rel="stylesheet" href="Signin.css"/>
+    <h1>Register Your Details</h1>
+    </head>
+    <body>
+        <div class="sign-In">
+            <div class="personal">
+    Enter Your Name:
+   <input type="text" placeholder="Enter your name" pattern="[A-Za-z]{7,14}"name="uname"/>
+   <br><br>
+   Age:  <input size="5"type="sdfgh" placeholder="18-35" name="uage"/>
+   <br><br>
+    Email ID:
+   <input type="email" placeholder="Enter your Email ID">
+   <br><br>
+    Mobile No:
+   <label for="phone"></label>
+   <input type="tel" placeholder="e.g.,12345-67890">
+   </div>
+   
+   <br><br>
+   Date of Birth:
+   <input type="date">
+   <br> <br>
+   Gender:
+   <label>
+   
+   <input type="radio" name="gender" value="Male"/>Male
+   
+   <input type="radio" name="gender" value="Female"/>Female
+   </label>
+   <br><br>
+   
+     Undergraduated: <input type="checkbox"/>
+                    <br>
+                    <br>
+     Postgraduated:  <input type="checkbox"/>       
+                    <br>
+                    <br>
+     You lived in:
+                 <input type="checkbox"/> CITY
+                 <input type="checkbox"/> TOWN
+                 <input type="checkbox"/> VILLAGE
+                 <br>
+                 <br>
+     City you lived:<!-- we are going to use (<datalist) for more efficient to select predefined options.-->
+                 <input list="cities"/> <!-- thsi input (list) also connected with entire options of (datalist) id-->
+                 <datalist id="cities"> 
+      <!--removed    <select name="city"multiple> using (multiple) attribute for selecting one to more at the same time-->
+                    <option value="CHI">channai</option> <!-- set as default by (selected) element-->
+                    <option value="BGR">Bengalur</option> <!-- Give a short form name by (value) element-->
+                    <option value="MBI">Mumbai</option>
+                    <option>Hydrabad</option>
+                    <option>Delhi</option>
+                    <option>Kolkatta</option>
+                    <option>Coimbatore</option>
+                    <option>lucknow</option>
+                  </datalist>
+                 <br>
+                 <br>
+                  </textarea> 
+                 <br>
+    Address:  <textarea rows="5" cols="15"> <!--the (<textarea> element) has been named-->
+            
+    
+    </textarea>
+            
+                   <br>
+                 <input class="b1"type="button" value="click me"/>  <!-- this is a normal button without value-->
+                 <input class="s1" type="submit"/>  
+                 <input class="r1"type="reset"/>             
+   <a href="Next.html">Next</a>
+   <a href="G.html">Back</a>
+   </div>
+    </body>
+</html>

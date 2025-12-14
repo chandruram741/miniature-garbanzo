@@ -1,0 +1,21 @@
+h1{
+    background-color: rgb(160, 67, 247);
+    border-radius: 20px;
+
+}
+@font-face {
+    font-family: occoluchioutline-1-00;
+    src: url("occoluchioutline-1-00.ttf");
+}
+h2{
+    font-family: occoluchioutline-1-00;
+    background-color: rgb(191, 154, 226);
+    border-radius: 10px;
+}
+body{
+    background-color:smoke whitesmoke ;
+}
+img{
+    width: 30%;
+    height: 25%;
+}

@@ -1,0 +1,77 @@
+.content-containers{
+    width: 65%;
+    margin: 20px;
+    padding: 20px;
+    border: 5px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+    line-height: 1.6;
+     color:white;
+     text-align: center;
+     background-color: rgb(190, 141, 236);
+     border-radius: 25px;
+     
+}
+
+.sub-seciton{
+    margin-top: 30px;
+    padding-left: 15px;
+    border-left: 3px;
+
+}
+
+.content-containers2{
+    width: 65%;
+    margin: 20px;
+    padding: 20px;
+    border: 5px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+    line-height: 1.6;
+     color: white;
+     text-align: center;
+      background-color: rgb(190, 141, 236);
+      border-radius: 25px;
+     
+}
+.content-containers3{
+    width: 65%;
+    margin: 20px;
+    padding: 20px;
+     background-color: rgb(190, 141, 236);
+    border: 5px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+    line-height: 1.6;
+    color:white;
+    text-align: center;
+    border-radius: 25px;
+    
+}
+body{
+    background-color: rgb(149, 75, 218);
+}
+@font-face {
+    font-family: chicagonormal-1-000 ;
+    src: url("chicagonormal-1-000.ttf");
+}
+h1{
+    
+    color: aliceblue;
+    text-shadow: 3px 7px black;
+    font-family:chicagonormal-1-000 ;
+}
+@font-face {
+    font-family:oxford-italic-oxford-italic;
+    src: url("oxford-italic-oxford-italic.ttf");
+}
+h2
+{
+    text-shadow: 2px 0px black;
+    font-family: oxford-italic-oxford-italic;
+}
+@font-face {
+    font-family: orlando-dienstag-27-sep-94-15-35-31;
+    src: url("orlando-dienstag-27-sep-94-15-35-31.ttf");
+
+}
+:where(.content-containers,.content-containers2,.content-containers3){
+    font-family: orlando-dienstag-27-sep-94-15-35-31;
+}

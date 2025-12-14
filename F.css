@@ -1,0 +1,114 @@
+@font-face {
+    font-family: drummon-bold-2-0;
+    src: url("drummon-bold-2-0.ttf");
+}
+@font-face {
+    
+    font-family: augie-1-0-mon-jan-6-1997;
+    src: url("augie-1-0-mon-jan-6-1997.ttf")
+}
+
+.b1{
+    float: right;
+    border: none;
+    outline: none;
+    padding: 10px;
+    margin: auto;
+    color: inherit;
+     
+}
+.head2{
+    float: left;
+    margin-right: 10px;
+    margin-top: 3px;
+    font-family: drummon-bold-2-0;
+    
+}
+
+
+.head3-centre{
+    margin-top: 5px;
+    text-align: left;
+    
+}
+
+h2{
+     
+     width: 300px;
+     border-radius: 20px;
+     
+     
+}
+.head-full{
+    background-color: tomato;
+}
+button{
+    border: none;
+    outline: none;
+    padding: 10px;
+    background-color: brown;
+}
+
+img{
+    
+    width: 100%;
+    
+    margin: auto;
+}
+.background-image{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.overlay-content{
+    
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: left;
+    position:fixed;
+    color: white;
+    padding: 20px;
+}
+h3{
+ margin: 0 0 15px 0;
+}
+
+  b2{
+    background-color: #007bdf;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor:pointer;
+    font-size: 16px;
+    
+
+
+}
+h1{
+    text-shadow: 5px 0px black;
+    margin: 0 0 15px 0;
+    font-family: augie-1-0-mon-jan-6-1997;
+}
+p{
+    font-family: augie-1-0-mon-jan-6-1997;
+    
+}
+.TV{
+    width: 35px;
+    height: 35px;
+    padding-top: auto;
+    padding-bottom: auto;
+}
+.WG{
+      width: 35px;
+    height: 35px;
+    padding-top: auto;
+    padding-bottom: auto;
+}
+.AT{
+      width: 35px;
+    height: 35px;
+    padding-top: auto;
+    padding-bottom: auto;
+}
